@@ -15,7 +15,8 @@ The scenes change every 20 seconds.
 | Button | What it does |
 |---|---|
 | A | Next scene |
-| B | Pause or resume automatic scene changes |
+| A (hold for about a second) | Pause or resume automatic scene changes. The board's LED glows blue while paused. |
+| B | Change brightness: very low, low, medium, high. The board remembers your choice after it is unplugged. |
 
 ## Install (about 10 minutes)
 
@@ -61,7 +62,8 @@ Open `main.py` on the board in Thonny, change one of these near the top, and sav
 
 - `MESSAGES`: the greetings that scroll across the screen.
 - `SCENE_SECONDS`: how long each scene shows.
-- `BRIGHTNESS`: from 0.1 to 1.0. These panels are very bright, so the default is 0.6.
+- `BRIGHTNESS_LEVELS`: the brightness steps that button B goes through, from 0.1 (very dim) to 1.0 (full).
+- `START_BRIGHTNESS`: which step to start on before B has ever been pressed (0 is the first). The default is medium, since these panels are very bright.
 
 ## If something looks wrong
 
